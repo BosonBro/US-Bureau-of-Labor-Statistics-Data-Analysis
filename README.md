@@ -12,4 +12,4 @@ Tech Stack: JupyterLab | Python (Pandas, Matplotlib, Seaborn, Numpy)
 
   There are a few conclusions that can be derived from this relatively brief analysis. Healthcare opportunities show no signs of slowing down. I posit that this can be attributed to the highly regulated nature and heavy emphasis on the implicitly human trait of empathy associated with the healthcare field. The demand increases for Solar Photovoltaic Installers and Wind Turbine Service Technicians indicate a strong correlation to the environmental need and social desire to implement green technology in our society. Last, but certainly not least, the demand for Data Scientists and higher wages for computer science and IT jobs are directly tied to advancements in artificial intelligence and the computing infrastructure of the world at large.
 
-<img width="1376" height="768" alt="Gemini_Update_Bar_Chart_Median_Wages" src="https://github.com/user-attachments/assets/9e65896a-fa37-4f3a-84a5-eafe00e33d48" />
+<img width="5092" height="3020" alt="Total Jobs 2025-2035" src="https://github.com/user-attachments/assets/e0d9f3e4-2be0-4d6c-8583-11627afc0397" />
